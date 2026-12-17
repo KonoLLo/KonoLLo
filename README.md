@@ -1,7 +1,5 @@
 <div align="center">
 
-# 我是 [KLein](https://github.com/KonoLLo)
-
 **二次元浓度超标 · 游戏玩家 · 喜欢折腾新东西**
 
 *打打游戏，写点小工具，探索点好玩的*
