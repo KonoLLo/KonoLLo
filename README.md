@@ -55,8 +55,9 @@
 
 ## 📈 活跃轨迹
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KonoLLo&theme=tokyo-night&hide_border=true&locale=cn&area=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=KonoLLo&theme=tokyo-night&hide_border=true&area=true)
+
 
 ## 🏆 成就墙
 
-![Trophy](https://github-profile-trophy.vercel.app/?username=KonoLLo&theme=tokyonight&no-frame=true&row=1&column=5&margin-w=12)
+![Trophy](https://github-profile-trophy-liard-delta.vercel.app/?username=KonoLLo&theme=tokyonight&no-frame=true&row=1&column=5&margin-w=12)
