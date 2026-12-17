@@ -5,7 +5,7 @@
 *打打游戏，写点小工具，探索点好玩的*
 
 <!-- 徽章区：把“你的用户名”改成自己的 -->
-![Followers](https://img.shields.io/github/followers/你的用户名?style=for-the-badge&logo=github&label=FOLLOWERS&color=0969da)
+![Followers](https://img.shields.io/github/followers/KonoLLo?style=for-the-badge&logo=github&label=FOLLOWERS&color=0969da)
 ![ACG](https://img.shields.io/badge/属性-二次元-ff69b4?style=for-the-badge&logo=gamepad)
 ![Gaming](https://img.shields.io/badge/日常-打游戏-9146FF?style=for-the-badge&logo=steam)
 ![Explore](https://img.shields.io/badge/爱好-折腾新东西-2ea44f?style=for-the-badge&logo=rocket)
