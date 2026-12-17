@@ -1,0 +1,28 @@
+name: Update README Cards
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # 每天定时自动更新
+  workflow_dispatch:    # 支持手动触发
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Generate Trophy Card
+        uses: soulteary/github-profile-trophy-action@v1.0.0
+        with:
+          options: "username=${{ github.repository_owner }}&theme=tokyonight&no-frame=true&row=1&column=5"
+          path: .github/assets/trophy.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit Cards
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add .github/assets/*.svg
+          git commit -m "Update README cards" || exit 0
+          git push
