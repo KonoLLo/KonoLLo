@@ -36,7 +36,7 @@
 
 ## 📊 GitHub 档案
 
-<div align="center">
+<div align="left">
 
 <img src="https://github-readme-stats.vercel.app/api?username=KonoLLo&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KonoLLo&layout=compact&theme=tokyonight&hide_border=true&locale=cn" height="165" />
