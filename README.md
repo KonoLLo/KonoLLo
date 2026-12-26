@@ -48,8 +48,8 @@
 
 ## 📊 GitHub 档案
 
-<img align="center" src="https://camo.githubusercontent.com/a1bea221380ba38db98e8ac8abb65f3b0fb88fc4a973643a6a222ea9e75e9d07/68747470733a2f2f6769746875622d726561646d652d707563652e76657263656c2e6170702f6170693f757365726e616d653d79757469616e38312673686f775f69636f6e733d7472756526686964653d636f6e7472696273267468656d653d616d6269656e745f6772616469656e7426686964655f626f726465723d74727565266c6f63616c653d636e" alt="KonoLLo's github stats" data-canonical-src="https://github-readme-puce.vercel.app/api?username=KonoLLo&amp;show_icons=true&amp;hide=contribs&amp;theme=ambient_gradient&amp;hide_border=true&amp;locale=cn" style="max-width: 100%;">
-<img align="center" src="https://camo.githubusercontent.com/fa729aa955dfcfd8b116c0bf88d9e4e5922f356703ed2d6ba39419451425bb85/68747470733a2f2f6769746875622d726561646d652d707563652e76657263656c2e6170702f6170692f746f702d6c616e67732f3f757365726e616d653d79757469616e3831266c61796f75743d636f6d70616374267468656d653d616d6269656e745f6772616469656e7426686964655f626f726465723d74727565266c6f63616c653d636e" data-canonical-src="https://github-readme-puce.vercel.app/api/top-langs/?username=KonoLLo&amp;layout=compact&amp;theme=ambient_gradient&amp;hide_border=true&amp;locale=cn" style="max-width: 100%;">
+<img src="https://github-readme-stats.vercel.app/api?username=KonoLLo&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KonoLLo&layout=compact&theme=tokyonight&hide_border=true&locale=cn" height="165" />
 
 ---
 
