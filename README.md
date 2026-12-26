@@ -50,14 +50,3 @@
 
 <img src="https://github-readme-stats.vercel.app/api?username=KonoLLo&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" height="165" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KonoLLo&layout=compact&theme=tokyonight&hide_border=true&locale=cn" height="165" />
-
----
-
-## 📈 活跃轨迹
-
-![Activity Graph](https://github-stats-extended.vercel.app/api?username=KonoLLo&theme=tokyo-night&hide_border=true&area=true)
-
-
-## 🏆 成就墙
-
-![Trophy](https://trophy.ryglcloud.net/?username=KonoLLo&theme=tokyonight&no-frame=true&row=1&column=5&margin-w=12)
