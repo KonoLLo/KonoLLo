@@ -43,10 +43,3 @@
 ## 🏷️ 兴趣标签
 
 `二次元` `游戏党` `独立游戏` `AI 玩具` `数码折腾` `摸鱼` `新东西收集癖`
-
----
-
-## 📊 GitHub 档案
-
-<img src="https://github-readme-stats.vercel.app/api?username=KonoLLo&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KonoLLo&layout=compact&theme=tokyonight&hide_border=true&locale=cn" height="165" />
