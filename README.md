@@ -37,9 +37,3 @@
 ![Skills](https://skillicons.dev/icons?i=vue,ts,js,html,css,bash,git,github,vscode)
 
 </details>
-
----
-
-## 🏷️ 兴趣标签
-
-`二次元` `游戏党` `独立游戏` `AI 玩具` `数码折腾` `摸鱼` `新东西收集癖`
